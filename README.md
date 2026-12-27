@@ -2,9 +2,9 @@
 
 # Yanca Fernandes
 
-**Desenvolvedora Front-end · UX-minded · Criadora de produtos digitais**
+**Desenvolvedora Front-end · Automação com IA · Criadora de produtos digitais**
 
-Transformo ideias em interfaces que funcionam de verdade — com código limpo, foco no usuário e uma boa dose de personalidade.
+Crio interfaces com foco no usuário e automações que fazem o trabalho repetitivo sozinhas — do site ao vídeo pronto para postar.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yanca-fernandes/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yan.desgn/)
@@ -16,16 +16,16 @@ Transformo ideias em interfaces que funcionam de verdade — com código limpo, 
 
 ## Sobre mim
 
-Sou desenvolvedora front-end com foco em **Next.js, TypeScript e UX**, criando interfaces responsivas, acessíveis e pensadas para resolver problemas reais.
+Sou desenvolvedora front-end com foco em **Next.js, TypeScript e UX**. Gosto de participar do processo inteiro: entender o problema, desenhar o fluxo no Figma, escrever o código e colocar no ar.
 
-Gosto de participar de todo o processo: entender a necessidade, organizar fluxos, prototipar no Figma e transformar decisões de produto em código limpo. Também trabalho com integração de APIs, autenticação, bancos de dados e publicação de aplicações.
+Hoje boa parte do meu tempo vai para **automação com IA**. Monto fluxos que pegam um produto ou uma ideia e entregam o conteúdo pronto: roteiro, imagens, mini vídeos, narração, legenda, montagem e agendamento nas redes. Quase tudo roda local, com custo zero, e eu só reviso e aprovo.
 
-Além de produtos web, desenvolvo **automações e ferramentas digitais** que simplificam tarefas. Meu objetivo é entregar experiências claras, úteis e com personalidade — por dentro e por fora.
+Também crio **skills para o Claude Code**: instruções e ferramentas em Python que ensinam o agente a seguir o meu processo, passo a passo, com as lições de cada entrega guardadas para a próxima.
 
 ```
-Linguagens favoritas:   TypeScript  →  quando precisa escalar
-                        Python      →  quando precisa de agilidade
-Stack atual:            Next.js + TypeScript + Tailwind
+TypeScript  →  produtos web (Next.js, React)
+Python      →  automação, vídeo e integração de APIs
+IA local    →  ComfyUI, Whisper e voz clonada, sem pagar por geração
 ```
 
 ---
@@ -34,40 +34,57 @@ Stack atual:            Next.js + TypeScript + Tailwind
 
 <div align="center">
 
-| Front-end | Ferramentas | Back-end & Dados |
-|-----------|-------------|-----------------|
-| ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) | ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) ![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=000) |
-| ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Shadcn/UI](https://img.shields.io/badge/shadcn%2Fui-000?style=flat-square&logo=shadcnui&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) | |
+| Front-end | Back-end & Dados | IA, vídeo & automação | Ferramentas |
+|-----------|------------------|-----------------------|-------------|
+| ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![ComfyUI](https://img.shields.io/badge/ComfyUI-1A1A1A?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square) | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000?style=flat-square&logo=shadcnui&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000?style=flat-square&logo=threedotjs&logoColor=white) | ![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=000) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white) | ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square) ![Magnific](https://img.shields.io/badge/Magnific-111?style=flat-square) | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
 </div>
 
 ---
 
-## Projetos em Destaque
+## Projetos em destaque
+
+### 🎬 Produção de vídeo com IA — do roteiro à montagem
+
+> Fluxos para canais de vídeo sem rosto: eu escolho o tema, e o agente entrega o resto para eu só finalizar.
+
+- **Como funciona:** pesquisa com fontes, roteiro com retenção, lista de cenas, imagens e clipes no ComfyUI, narração, script de montagem no After Effects e cortes verticais para Shorts, Reels e TikTok
+- **Desmontar um vídeo de referência:** baixa, transcreve palavra por palavra, lê os quadros e escreve a "receita" do estilo para refazer com outro roteiro
+- **Stack:** Claude Code · Python · ComfyUI · Whisper · FFmpeg · After Effects · Three.js
+
+---
 
 ### 🌐 Yanca.dev — Portfólio & Oficina Digital
 
-> Meu espaço profissional na web, criado para apresentar meu trabalho como uma oficina digital: da ideia inicial à entrega de uma interface clara e funcional.
+> Meu espaço profissional na web: da ideia inicial à entrega de uma interface clara e funcional.
 
-- **Objetivo:** Reunir projetos, serviços, processo de trabalho e ferramentas digitais em uma experiência única, facilitando o contato com clientes e colaboradores
-- **Minha atuação:** Estratégia de conteúdo, UX/UI e desenvolvimento front-end completo
+- **Minha atuação:** estratégia de conteúdo, UX/UI e desenvolvimento front-end
+- **Destaques:** interface responsiva, projetos selecionados, processo de criação, catálogo de ferramentas e contato pelo WhatsApp
 - **Stack:** Next.js · TypeScript · Tailwind CSS
-- **Destaques:** Interface responsiva, navegação direta, projetos selecionados, apresentação do processo de criação, catálogo de ferramentas e contato integrado pelo WhatsApp
-- **Status:** Online e em evolução
+- **Status:** No ar e em evolução
 
-🔗 [Acessar yancafernandes.com.br](https://yancafernandes.com.br/)
+🔗 [yancafernandes.com.br](https://yancafernandes.com.br/)
+
+---
+
+### 🗂️ Thor — Gestão de processos do SEI
+
+> Sistema web para cadastrar, pesquisar, atualizar e excluir processos do Sistema Eletrônico de Informações.
+
+- **Destaques:** login com Firebase Authentication, dados no Firestore, notificações e layout responsivo
+- **Stack:** React · TypeScript · Firebase
+
+🔗 [Ver demonstração](https://thor-indol.vercel.app) · [Repositório](https://github.com/yancafer/thor)
 
 ---
 
 ### 🎄 Bingo Natalino — App de Bingo Online
 
-> Aplicação web que transforma o bingo tradicional em uma experiência natalina interativa, divertida e fácil de conduzir.
+> O bingo tradicional numa experiência natalina, fácil de conduzir.
 
-- **Objetivo:** Simplificar o sorteio e deixar a brincadeira mais dinâmica, dispensando controles manuais durante a partida
-- **Como funciona:** Sorteia números pelas letras B-I-N-G-O, exibe frases clássicas e anuncia cada resultado por voz usando recursos nativos do navegador
-- **Stack:** React · Vite · CSS · Web Speech API
-- **Destaques:** Sorteio sem repetição, narração automática, frases como "Dois patinhos na lagoa" e nova rodada com reembaralhamento
-- **Status:** Finalizado
+- **Como funciona:** sorteia pelas letras B-I-N-G-O sem repetir, mostra frases clássicas ("Dois patinhos na lagoa") e anuncia cada número por voz com a Web Speech API
+- **Stack:** React · Vite · TypeScript
 
 🔗 [Ver demonstração](https://bingo-app-kohl.vercel.app/) · [Repositório](https://github.com/yancafer/bingo-app)
 
